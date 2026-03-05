@@ -1,0 +1,16 @@
+# 图片资源说明
+
+需要以下图片文件：
+
+1. front-step1.png - 正面刷牙步骤1
+2. side-step1.png - 侧面刷牙步骤1
+3. front-step2.png - 正面刷牙步骤2
+4. side-step2.png - 侧面刷牙步骤2
+5. front-step3.png - 正面刷牙步骤3
+6. side-step3.png - 侧面刷牙步骤3
+7. front-step4.png - 正面刷牙步骤4
+8. side-step4.png - 侧面刷牙步骤4
+
+图片风格：可爱的卡通风格，适合小朋友。
+
+尺寸建议：300x300像素

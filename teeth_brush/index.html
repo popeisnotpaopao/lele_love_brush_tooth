@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小乐爱刷牙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <h1>小乐爱刷牙</h1>
+            <div class="header-right">
+                <button id="check-in-btn" class="check-in-btn">打卡记录</button>
+            </div>
+        </header>
+
+        <!-- 开始页面 -->
+        <div id="start-page" class="page active">
+            <div class="start-content">
+                <h2>欢迎来到小乐爱刷牙</h2>
+                <p>让我们一起学习正确的刷牙方法吧！</p>
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=cute%20cartoon%20toothbrush%20and%20teeth%20for%20children&image_size=square_hd" alt="小乐爱刷牙" class="start-image">
+                <button id="start-game-btn" class="start-btn">开始刷牙</button>
+            </div>
+        </div>
+
+        <!-- 刷牙步骤页面 -->
+        <div id="brushing-page" class="page">
+            <div class="step-container">
+                <h2 id="step-title">巴氏刷牙法步骤</h2>
+                <p id="step-description">准备开始刷牙啦！</p>
+                
+                <div class="animation-container">
+                    <div class="animation-wrapper">
+                        <img id="front-animation" class="animation-image" src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=cute%20cartoon%20brushing%20teeth%20outer%20surface%20front%20view%20red%20lips%20blue%20toothbrush%20white%20teeth&image_size=square_hd" alt="正面演示">
+                        <div class="animation-label">正面</div>
+                    </div>
+                    <div class="animation-wrapper">
+                        <img id="side-animation" class="animation-image" src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=cute%20cartoon%20brushing%20teeth%20outer%20surface%20side%20view%20red%20lips%20blue%20toothbrush%20white%20teeth&image_size=square_hd" alt="侧面演示">
+                        <div class="animation-label">侧面</div>
+                    </div>
+                </div>
+
+                <div class="timer-container">
+                    <div id="timer" class="timer">30</div>
+                    <div class="timer-label">倒计时</div>
+                </div>
+
+                <div class="button-container">
+                    <button id="next-btn" class="control-btn" disabled>下一步</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 结束页面 -->
+        <div id="end-page" class="page">
+            <div class="end-content">
+                <h2>恭喜你完成刷牙！</h2>
+                <p>你真棒！今天的刷牙任务已经完成。</p>
+                <img src="https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=cute%20cartoon%20happy%20teeth%20smiling&image_size=square_hd" alt="刷牙完成" class="end-image">
+                <div class="monthly-stats">
+                    <h3>本月刷牙记录</h3>
+                    <p id="monthly-count">已完成 <span id="count-number">0</span> 次</p>
+                </div>
+                <button id="restart-btn" class="start-btn">重新开始</button>
+            </div>
+        </div>
+
+        <footer class="game-footer">
+            <p>© 2026 小乐爱刷牙 - 帮助小朋友养成良好的刷牙习惯</p>
+        </footer>
+    </div>
+
+    <!-- 打卡记录弹窗 -->
+    <div id="check-in-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>打卡记录</h2>
+            <div id="check-in-calendar" class="check-in-calendar"></div>
+        </div>
+    </div>
+
+    <!-- 音频元素 -->
+    <audio id="background-music" loop>
+        <source src="https://assets.mixkit.co/active_storage/sfx/2563/2563-preview.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="brush-sound">
+        <source src="https://assets.mixkit.co/active_storage/sfx/2066/2066-preview.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
